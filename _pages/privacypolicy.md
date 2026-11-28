@@ -5,7 +5,7 @@ include_in_header: false
 ---
 
 **Last updated**  
-October 1 2021
+November 28 2026
 
 **Privacy Policy**
 
@@ -24,6 +24,10 @@ For a better experience, while using our Service, we may require you to provide 
 **Log Data**
 
 We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
+
+**Crash Reports**
+
+When the app crashes or hits an error, it sends a crash report to Firebase Crashlytics, a Google service. A report contains the error and stack trace, the app version, device model, operating system version, free memory and disk space, and a random installation ID. It does not contain your habits, your email address or your name. We use crash reports only to find and fix bugs. Crashlytics keeps them for 90 days. Google's privacy policy applies to this processing: [https://policies.google.com/privacy](https://policies.google.com/privacy).
 
 **Cookies**
 
